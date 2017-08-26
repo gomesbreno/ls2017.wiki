@@ -1,5 +1,5 @@
 # Atividade supervisionada da aula 4 26/08/2017
-## quais os principais ambientes de desenvolvimento  para as linguagens Java, C#, JavaScript e Swift ?
+## Quais os principais ambientes de desenvolvimento  para as linguagens Java, C#, JavaScript e Swift ?
 ### Java
 #### Netbeans, Eclipse, intellij.
 ### C#
