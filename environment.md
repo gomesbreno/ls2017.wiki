@@ -3,8 +3,8 @@
 ### Java
 #### [Netbeans](https://netbeans.org/downloads/), [Eclipse](http://www.eclipse.org/downloads/eclipse-packages/), [intellij](https://www.jetbrains.com/idea/).
 ### C#
-#### C# Express, intellij, MonoDevelop.
+#### [C# Express](https://msdn.microsoft.com/en-us/library/bb976066(v=xnagamestudio.30).aspx), [intellij](https://www.jetbrains.com/idea/), [MonoDevelop](http://www.monodevelop.com/).
 ### JavaScript 
-#### ActiveState's Komodo IDE, Eclipse with JSDT (JavaScript Development Tools), Microsoft's Visual Studio 
+#### [ActiveState's Komodo IDE](https://www.activestate.com/komodo-ide), [Eclipse with JSDT](https://www.jetbrains.com/idea/), [Microsoft's Visual Studio](https://www.visualstudio.com/pt-br/?rr=https%3A%2F%2Fwww.google.com.br%2F) 
 ### Swift
 #### AppCode, Xcode, CodeRunner 2 
